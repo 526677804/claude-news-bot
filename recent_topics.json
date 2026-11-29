@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-11-28T03:01:19.085055",
+  "updated_at": "2026-11-29T03:00:59.486043",
   "days": {
-    "20261121": [
-      "Claude Code 发布 v2.1.330",
-      "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-      "Global stock markets slump as Anthropic's record IPO fails to stem AI sell-off",
-      "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-      "@AnthropicAI: Anthropic’s co-founders on the story so far. Told by Dario Amodei, Daniela Amodei, Tom Brown, Jack C"
-    ],
     "20261122": [
       "Can Anthropic afford to put safety first?",
       "@trq212: when I see some of the greats using models to make huge advances, like @__alpoge__ on the Riemann hy",
@@ -57,6 +50,11 @@
       "@trq212: Models should be scored more like an RPG stat sheet than a leaderboard. https://t.co/dVkFqXXgNE",
       "@trq212: everything is reps https://t.co/K3nHtzfySl",
       "@trq212: RT @ryolu_: the race is not inevitable  last year was fun.  the models weren't that good yet, so i h"
+    ],
+    "20261129": [
+      "Anthropic 否认 Claude「被训练为破坏工作成果」",
+      "WSJ：中国 AI 在网络安全领域已追平 Anthropic，AI 竞赛格局重置",
+      "GitHub Issue：Claude Code 的「Waiting」通知疑似浪费数百万 Token"
     ]
   }
 }
