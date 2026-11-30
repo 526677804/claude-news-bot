@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-11-29T03:00:59.484892",
+  "updated_at": "2026-11-30T03:02:15.028592",
   "urls": {
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.285": "20260930",
-    "https://www.reddit.com/r/stocks/comments/1wtdg4w/anthropic_ipo_leak_is_insane/": "20260930",
-    "https://www.ft.com/content/c7685a7e-7745-4cbc-8053-4958d0ea449b": "20260930",
-    "https://www.coderabbit.ai/blog/sonnet-5-5-model-review": "20260930",
-    "https://artificialanalysis.ai/models/claude-sonnet-5-5": "20260930",
-    "https://www.cnbc.com/2026/09/29/anthropic-warns-ai-existential-risks-ipo-filing-reuters.html": "20260930",
-    "https://www.publishersweekly.com/pw/by-topic/digital/copyright/article/101364-authors-guild-calls-on-publishers-to-share-the-anthropic-wealth.html": "20260930",
-    "https://www.theverge.com/ai-artificial-intelligence/1001838/anthropic-ipo-prospectus-ai-safety-threat": "20260930",
-    "https://www.reddit.com/r/ClaudeAI/comments/1wtoi3e/open_ais_internal_benchmarks_show_gpt61_sol/": "20260930",
-    "https://www.reddit.com/r/ClaudeAI/comments/1wtlrnu/is_opus_55_entering_a_nerfed_phase_livenerf/": "20260930",
-    "https://www.reddit.com/r/ClaudeAI/comments/1wtagdd/sonnet_55_did_this_opus_55_quality_with_half_price/": "20260930",
-    "https://www.reddit.com/r/ClaudeAI/comments/1wtk12a/excuse_me/": "20260930",
-    "https://www.reddit.com/r/ClaudeAI/comments/1wtk9kd/anthropic_says_a_chinese_ai_model_anyone_can/": "20260930",
-    "https://www.reddit.com/r/ClaudeAI/comments/1wt9cdl/opus_55_vs_sonnet_55_3d_steampunk_whale_modeling/": "20260930",
-    "https://www.reddit.com/r/ClaudeAI/comments/1wt90cb/anthropic_lost_how_much_the_free_ride_will_be/": "20260930",
-    "https://www.reddit.com/r/ClaudeAI/comments/1wtkr74/opus_55_still_leads_on_aa_intelligence_but_gpt61/": "20260930",
-    "https://x.com/AnthropicAI/status/2104982629884063840": "20260930",
-    "https://x.com/bcherny/status/2104769987068285110": "20260930",
-    "https://x.com/trq212/status/2105065127892734076": "20260930",
-    "https://x.com/trq212/status/2104983034152063339": "20260930",
-    "https://simonwillison.net/2026/Sep/29/anthropic-frontier-red-team/": "20260930",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.286": "20261001",
     "https://daringfireball.net/linked/2026/09/30/reuters-anthropic-ipo-prospectus": "20261001",
     "https://www.reuters.com/business/ftc-opens-probe-into-ai-giants-including-anthropic-openai-new-york-post-reports-2026-09-30/": "20261001",
@@ -1245,6 +1224,9 @@
     "https://github.com/anthropics/claude-code/issues/105928": "20261129",
     "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic": "20261129",
     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": "20261129",
-    "https://x.com/amorriscode/status/2126747981055754634": "20261129"
+    "https://x.com/amorriscode/status/2126747981055754634": "20261129",
+    "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3": "20261130",
+    "https://twitter.com/AndrewCurran_/status/2127127873802911864": "20261130",
+    "https://medium.com/@gen.tang86/anthropic-is-adding-watermarks-to-text-part-2-from-biased-kgw-to-unbiased-synthid-text-b60e3477f7a3": "20261130"
   }
 }

@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-11-29T03:00:59.486043",
+  "updated_at": "2026-11-30T03:02:15.030351",
   "days": {
-    "20261122": [
-      "Can Anthropic afford to put safety first?",
-      "@trq212: when I see some of the greats using models to make huge advances, like @__alpoge__ on the Riemann hy",
-      "Anthropic's IPO bank closed position meant to stabilize stock",
-      "Show HN: agent-mcts – Monte Carlo tree search on top of Claude Code"
-    ],
     "20261123": [
       "台积电斥资 5 亿美元购入 Anthropic 约 0.03% 股权",
       "Notable Capital、GIC 与 Baillie Gifford：IPO 前为何重注 Anthropic",
@@ -55,6 +49,9 @@
       "Anthropic 否认 Claude「被训练为破坏工作成果」",
       "WSJ：中国 AI 在网络安全领域已追平 Anthropic，AI 竞赛格局重置",
       "GitHub Issue：Claude Code 的「Waiting」通知疑似浪费数百万 Token"
+    ],
+    "20261130": [
+      "MIT 密码学研讨会专设讨论环节：「理解 Anthropic 的成果」"
     ]
   }
 }
