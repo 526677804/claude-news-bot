@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-11-30T03:02:15.030351",
+  "updated_at": "2026-12-01T03:01:55.170611",
   "days": {
-    "20261123": [
-      "台积电斥资 5 亿美元购入 Anthropic 约 0.03% 股权",
-      "Notable Capital、GIC 与 Baillie Gifford：IPO 前为何重注 Anthropic",
-      "Anthropic 2028 年用电结构：87% 天然气、11% 煤炭"
-    ],
     "20261124": [
       "Anthropic 推出 Claude Ship（beta）：AI 可审阅、修复并按策略批准 PR",
       "Claude Code 发布 v2.1.331",
@@ -52,6 +47,15 @@
     ],
     "20261130": [
       "MIT 密码学研讨会专设讨论环节：「理解 Anthropic 的成果」"
+    ],
+    "20261201": [
+      "Anthropic 正式发布格密码学理论论文系列",
+      "Claude Code 发布 v2.1.333",
+      "Claude Code Projects 公测范围扩大至 Team 与 Enterprise",
+      "Claude Security 插件现可作为 GitHub Action 运行",
+      "TechCrunch：Anthropic 将下一代模型的预训练推迟六周，Amodei 呼吁立法放缓前沿研发",
+      "Fewer：号称在答案不变的前提下削减 86% 的 Claude Code Token 消耗",
+      "Simon Willison：Week Progress 小工具"
     ]
   }
 }
