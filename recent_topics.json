@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-03T03:02:04.063065",
+  "updated_at": "2026-12-04T03:02:26.595440",
   "days": {
-    "20261126": [
-      "Anthropic 工程博客：Claude Messages API 从 Python 迁移到 Rust",
-      "TechCrunch：Dario Amodei 回应「把人类控制权让渡给 AI」的指责，称其「荒谬」",
-      "Claude Code 核心团队成员 @trq212 宣布加入 OpenAI",
-      "Karpathy：让 Claude 用真实美国数据生成「文明」风格游戏地图",
-      "Hacker News 热帖：Anthropic 相关 GRH 的 Lean 验证「大幅精简版」"
-    ],
     "20261127": [
       "测试者称经「Opus 5.5 Extra」路由疑似用到 Claude Opus 5.6",
       "华尔街预计 Anthropic 承诺的 9000 亿美元债务将被评为垃圾级",
@@ -48,6 +41,17 @@
       "Dwarkesh：Anthropic 与 OpenAI 应公开其「内部秘模型」",
       "「一年最忙的一周，Anthropic 封了我们」",
       "Web-Bench：三款 Claude Code 多智能体工具 vs 单会话"
+    ],
+    "20261204": [
+      "九家科技巨头联合声明：加速迁移至后量子密码学",
+      "Claude Code 发布 v2.1.336",
+      "Claude 登陆 Apple Watch",
+      "Anthropic Terraform Provider 进入公开测试",
+      "中国 AI 专家反对 Anthropic 与 OpenAI「放缓前沿研发」的呼吁",
+      "hue-claude：Claude Code 完成或需输入时闪烁 Philips Hue 灯",
+      "Personal Finance 功能 beta 已覆盖美国全部 Pro / Max / Ultra 用户",
+      "Claude 统一 Changelog 上线",
+      "Built with Claude Japan 2026 获奖名单公布"
     ]
   }
 }
