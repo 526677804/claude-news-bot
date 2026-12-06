@@ -1,11 +1,6 @@
 {
-  "updated_at": "2026-12-05T03:02:01.260084",
+  "updated_at": "2026-12-06T03:01:41.839727",
   "days": {
-    "20261128": [
-      "@trq212: Models should be scored more like an RPG stat sheet than a leaderboard. https://t.co/dVkFqXXgNE",
-      "@trq212: everything is reps https://t.co/K3nHtzfySl",
-      "@trq212: RT @ryolu_: the race is not inevitable  last year was fun.  the models weren't that good yet, so i h"
-    ],
     "20261129": [
       "Anthropic 否认 Claude「被训练为破坏工作成果」",
       "WSJ：中国 AI 在网络安全领域已追平 Anthropic，AI 竞赛格局重置",
@@ -54,6 +49,14 @@
       "FT：Anthropic 与 OpenAI 系统据报易受中国国家黑客攻击",
       "NSA 据报要求 OpenAI 与 Anthropic 暂停密码学研究",
       "用 Claude Opus 5.5 一个周末做出多人桌游"
+    ],
+    "20261206": [
+      "Anthropic 与 OpenAI 联合声明：测试未发布模型时发现互联网密码学弱点",
+      "BBC：Anthropic 投资人警告——若 AI 失控或面临灭绝风险",
+      "Graphify：把代码库变成可查询知识图谱的 Claude Code Skill",
+      "gstack：让 Agent 写出的代码可被信任地交付",
+      "ECC：面向多 Agent 的 Harness 性能优化系统",
+      "LessWrong：Anthropic 并未践行其公开理念"
     ]
   }
 }
