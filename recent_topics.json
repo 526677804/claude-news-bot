@@ -1,9 +1,6 @@
 {
-  "updated_at": "2026-12-07T03:04:19.627727",
+  "updated_at": "2026-12-08T03:03:15.030804",
   "days": {
-    "20261130": [
-      "MIT 密码学研讨会专设讨论环节：「理解 Anthropic 的成果」"
-    ],
     "20261201": [
       "Anthropic 正式发布格密码学理论论文系列",
       "Claude Code 发布 v2.1.333",
@@ -56,6 +53,14 @@
     "20261207": [
       "为 Claude Code 添加信息密度更高的状态栏",
       "Claude 开始用你自己的 Token 帮 Anthropic 准备 Bug 报告"
+    ],
+    "20261208": [
+      "Claude Code 发布 v2.1.339",
+      "《哈利·波特》出版商 Bloomsbury 获 Anthropic 720 万英镑赔付",
+      "路透社：Anthropic CEO 称美国仅应在中国同步放缓时才暂停 AI 研发",
+      "Dario Amodei：长文回应「Anthropic 言行不一」质疑",
+      "Claude Tag 支持只读 GitHub 权限",
+      "Simon Willison：用 Claude Code Remote Control 周末做出 Cohere 实时转写 Web App"
     ]
   }
 }
