@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-08T03:03:15.030804",
+  "updated_at": "2026-12-09T03:02:24.948205",
   "days": {
-    "20261201": [
-      "Anthropic 正式发布格密码学理论论文系列",
-      "Claude Code 发布 v2.1.333",
-      "Claude Code Projects 公测范围扩大至 Team 与 Enterprise",
-      "Claude Security 插件现可作为 GitHub Action 运行",
-      "TechCrunch：Anthropic 将下一代模型的预训练推迟六周，Amodei 呼吁立法放缓前沿研发",
-      "Fewer：号称在答案不变的前提下削减 86% 的 Claude Code Token 消耗",
-      "Simon Willison：Week Progress 小工具"
-    ],
     "20261203": [
       "Claude 首次可通过 AWS AI Factories 在企业本地数据中心运行",
       "Claude Code 发布 v2.1.335",
@@ -61,6 +52,18 @@
       "Dario Amodei：长文回应「Anthropic 言行不一」质疑",
       "Claude Tag 支持只读 GitHub 权限",
       "Simon Willison：用 Claude Code Remote Control 周末做出 Cohere 实时转写 Web App"
+    ],
+    "20261209": [
+      "Anthropic 正式禁止用 Claude 研究破解主流加密算法",
+      "Claude Code 发布 v2.1.340",
+      "Claude Tag 正式进入 GA",
+      "Claude Managed Agents 与 Claude Tag 支持 WAG（beta）",
+      "参与黄仁勋听证的参议员与约 120 万美元 Anthropic 关联捐款",
+      "五位美国州级官员要求推迟 Anthropic 纳入指数，理由牵涉 SpaceX 波动",
+      "用户在 Claude 中威胁 Anthropic，公司向旧金山警方移交身份信息",
+      "官方博客：Agent Harness 常见反模式 + 配套 Skill",
+      "Dario Amodei：州级 AI 安全法案开始推进",
+      "用 Claude 助力太阳系外天体发现"
     ]
   }
 }
