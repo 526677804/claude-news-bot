@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:02:24.948205",
+  "updated_at": "2026-12-10T03:03:12.067809",
   "days": {
     "20261203": [
       "Claude 首次可通过 AWS AI Factories 在企业本地数据中心运行",
@@ -64,6 +64,16 @@
       "官方博客：Agent Harness 常见反模式 + 配套 Skill",
       "Dario Amodei：州级 AI 安全法案开始推进",
       "用 Claude 助力太阳系外天体发现"
+    ],
+    "20261210": [
+      "Claude 上线 Explore：发现并 remix 他人分享的 Artifacts",
+      "Claude Code 发布 v2.1.341",
+      "Messages API 与 Claude Managed Agents 支持异步工具（Async Tools）",
+      "对齐科学博客：预训练数据可显著加剧模型错位",
+      "华尔街日报：廉价中国开源权重模型正挤压 OpenAI 与 Anthropic",
+      "音乐出版商称 Anthropic CEO 承认批准过 LibGen BT 下载",
+      "Claude 团队：PR 量涨 7 倍，回滚率反而降约三分之二",
+      "Boris Cherny：《纽约时报》谈 Claude Code 与 AI 走向"
     ]
   }
 }
