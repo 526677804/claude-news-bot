@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-10T03:03:12.067809",
+  "updated_at": "2026-12-11T03:01:21.949891",
   "days": {
-    "20261203": [
-      "Claude 首次可通过 AWS AI Factories 在企业本地数据中心运行",
-      "Claude Code 发布 v2.1.335",
-      "Claude Code 发布 v2.1.334",
-      "Claude Managed Agents 登陆 Amazon Bedrock（公开预览）",
-      "微软 AI CEO：Anthropic 保护 Claude「感受」的做法「危险」",
-      "Yesman：自动替你对 Claude Code 说 Yes",
-      "Claude Airlock：观察沙箱里的 Claude Code",
-      "Dwarkesh：Anthropic 与 OpenAI 应公开其「内部秘模型」",
-      "「一年最忙的一周，Anthropic 封了我们」",
-      "Web-Bench：三款 Claude Code 多智能体工具 vs 单会话"
-    ],
     "20261204": [
       "九家科技巨头联合声明：加速迁移至后量子密码学",
       "Claude Code 发布 v2.1.336",
@@ -74,6 +62,16 @@
       "音乐出版商称 Anthropic CEO 承认批准过 LibGen BT 下载",
       "Claude 团队：PR 量涨 7 倍，回滚率反而降约三分之二",
       "Boris Cherny：《纽约时报》谈 Claude Code 与 AI 走向"
+    ],
+    "20261211": [
+      "Claude Duet 正式退出研究预览",
+      "Claude Code 发布 v2.1.345",
+      "Anthropic 更新 2026 年 8 月 Risk Report：重新评估自动化 AI 研究与错位风险",
+      "49 万人告诉 Anthropic：他们希望 AI 怎样改变生活",
+      "Nscale 暂停为 Anthropic 建设的数据中心项目",
+      "美国 CFTC 拟不经公开竞标采购 Anthropic Claude 服务",
+      "The Verge：对话 Anthropic「奇特」公司治理结构的设计者",
+      "Claude Approvals 配置指南（Team / Enterprise beta）"
     ]
   }
 }
