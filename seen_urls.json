@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-11T03:01:21.948246",
+  "updated_at": "2026-12-12T03:01:20.564159",
   "urls": {
-    "https://www.anthropic.com/news/genesis-mission-commitment": "20261012",
-    "https://dair-community.social/@emilymbender/117412868905734653": "20261012",
-    "https://www.phoronix.com/news/Linus-Torvalds-Claude-Code": "20261012",
-    "https://apnews.com/article/artificial-intelligence-anthropic-claude-0acc6ac46d4d80db805e8d55468a6fe1": "20261012",
-    "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/": "20261012",
-    "https://www.reddit.com/r/Anthropic/comments/1x3bg5t/an_honest_days_work/": "20261012",
-    "https://www.reddit.com/r/ClaudeAI/comments/1x3olix/i_made_a_free_minecraft_mod_where_claude_builds/": "20261012",
-    "https://www.reddit.com/r/Anthropic/comments/1x3m5lk/use_claude_to_never_leave_any_from_an/": "20261012",
-    "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/": "20261012",
-    "https://www.reddit.com/r/Anthropic/comments/1x33q8q/new_projects_rolling_out_for_chat_and_cowork_oh/": "20261012",
-    "https://x.com/trq212/status/2109329495341867391": "20261012",
     "https://www.anthropic.com/news/2026-usage-policy-update": "20261013",
     "https://www.cnbc.com/2026/10/07/anthropic-will-be-most-ridiculous-ipo-of-year-analyst-says.html": "20261013",
     "https://micahflee.com/just-say-no-to-openai-and-anthropic/": "20261013",
@@ -1132,6 +1121,23 @@
     "https://x.com/noahzweben/status/2131211218249711632": "20261211",
     "https://x.com/lydiahallie/status/2131108642862854295": "20261211",
     "https://x.com/ClaudeDevs/status/2131114528100237504": "20261211",
-    "https://x.com/bcherny/status/2131105499487887415": "20261211"
+    "https://x.com/bcherny/status/2131105499487887415": "20261211",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.346": "20261212",
+    "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": "20261212",
+    "https://twitter.com/claudeligula/status/2131458547317604808": "20261212",
+    "https://news.ycombinator.com/item?id=50859956": "20261212",
+    "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/": "20261212",
+    "https://www.digitalmusicnews.com/2026/12/09/concord-anthropic-book-torrenting-amodei/": "20261212",
+    "https://alignment.anthropic.com/2026/pretraining-misalignment/#situational-awareness-can-occur-in-pt-models": "20261212",
+    "https://fardesk.franzai.com/": "20261212",
+    "https://x.com/AnthropicAI/status/2131398848014888976": "20261212",
+    "https://x.com/ClaudeDevs/status/2131425756920304017": "20261212",
+    "https://x.com/noahzweben/status/2131508130916032879": "20261212",
+    "https://x.com/amorriscode/status/2131399482579280169": "20261212",
+    "https://x.com/lydiahallie/status/2131464844360716666": "20261212",
+    "https://x.com/alexalbert__/status/2131429731061146017": "20261212",
+    "https://x.com/amorriscode/status/2131126002915152230": "20261212",
+    "https://x.com/amorriscode/status/2131083513034060004": "20261212",
+    "https://x.com/ClaudeCodeLog/status/2131563675374743689": "20261212"
   }
 }

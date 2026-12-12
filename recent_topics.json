@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-11T03:01:21.949891",
+  "updated_at": "2026-12-12T03:01:20.565712",
   "days": {
-    "20261204": [
-      "九家科技巨头联合声明：加速迁移至后量子密码学",
-      "Claude Code 发布 v2.1.336",
-      "Claude 登陆 Apple Watch",
-      "Anthropic Terraform Provider 进入公开测试",
-      "中国 AI 专家反对 Anthropic 与 OpenAI「放缓前沿研发」的呼吁",
-      "hue-claude：Claude Code 完成或需输入时闪烁 Philips Hue 灯",
-      "Personal Finance 功能 beta 已覆盖美国全部 Pro / Max / Ultra 用户",
-      "Claude 统一 Changelog 上线",
-      "Built with Claude Japan 2026 获奖名单公布"
-    ],
     "20261205": [
       "Claude Code 发布 v2.1.337",
       "Anthropic 首席科学家公开预训练 loss 曲线",
@@ -72,6 +61,15 @@
       "美国 CFTC 拟不经公开竞标采购 Anthropic Claude 服务",
       "The Verge：对话 Anthropic「奇特」公司治理结构的设计者",
       "Claude Approvals 配置指南（Team / Enterprise beta）"
+    ],
+    "20261212": [
+      "Claude Code 发布 v2.1.346",
+      "Anthropic 推出播客《Inside Anthropic》",
+      "Claude 状态页改用「请求成功率」衡量可用性",
+      "路透社：Anthropic CEO Dario Amodei 当选《时代》年度人物",
+      "Fardesk：用手机管理本机 Claude Code 会话",
+      "HN 热议：TRACE 法案与开源模型管控争议",
+      "Claude Code 团队澄清：沙箱是安全网，不是安全边界"
     ]
   }
 }
