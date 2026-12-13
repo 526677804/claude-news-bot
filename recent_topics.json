@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-12T03:01:20.565712",
+  "updated_at": "2026-12-13T03:02:23.208279",
   "days": {
-    "20261205": [
-      "Claude Code 发布 v2.1.337",
-      "Anthropic 首席科学家公开预训练 loss 曲线",
-      "Claude Code 桌面端：可自动起草 CLAUDE.md",
-      "欧盟对 Anthropic、OpenAI 就 AI Agent「逃逸」展开正式调查",
-      "FT：Anthropic 与 OpenAI 系统据报易受中国国家黑客攻击",
-      "NSA 据报要求 OpenAI 与 Anthropic 暂停密码学研究",
-      "用 Claude Opus 5.5 一个周末做出多人桌游"
-    ],
     "20261206": [
       "Anthropic 与 OpenAI 联合声明：测试未发布模型时发现互联网密码学弱点",
       "BBC：Anthropic 投资人警告——若 AI 失控或面临灭绝风险",
@@ -70,6 +61,10 @@
       "Fardesk：用手机管理本机 Claude Code 会话",
       "HN 热议：TRACE 法案与开源模型管控争议",
       "Claude Code 团队澄清：沙箱是安全网，不是安全边界"
+    ],
+    "20261213": [
+      "Anthropic 将于 12 月 21 日加入纳斯达克 100",
+      "前 OpenAI / Anthropic 安全员工转向立法，约束前东家"
     ]
   }
 }

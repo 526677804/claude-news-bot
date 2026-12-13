@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-12T03:01:20.564159",
+  "updated_at": "2026-12-13T03:02:23.204708",
   "urls": {
-    "https://www.anthropic.com/news/2026-usage-policy-update": "20261013",
-    "https://www.cnbc.com/2026/10/07/anthropic-will-be-most-ridiculous-ipo-of-year-analyst-says.html": "20261013",
-    "https://micahflee.com/just-say-no-to-openai-and-anthropic/": "20261013",
-    "https://startupfortune.com/linus-torvalds-used-claude-code-to-rewrite-how-linux-reads-cached-files/": "20261013",
-    "https://github.com/onlyilkr/claude-migrate": "20261013",
-    "https://www.lesswrong.com/posts/Hb5aCFtLuHc5uvAgX/anthropic-s-corporate-structure": "20261013",
-    "https://www.reddit.com/r/ClaudeAI/comments/1x4662c/damage_control_by_captaininsightx/": "20261013",
-    "https://www.reddit.com/r/Anthropic/comments/1x4gnwp/anthropic_houthis_used_claude_ai_to_make_self/": "20261013",
-    "https://www.reddit.com/r/ClaudeAI/comments/1x4bv39/5hr_limit_now_bumped_to_24hr/": "20261013",
-    "https://www.reddit.com/r/Anthropic/comments/1x47uke/anthropic_has_achieved_peak_ai_safety_claude_is/": "20261013",
-    "https://www.reddit.com/r/ClaudeAI/comments/1x48ecy/meta_says_its_new_muse_wonder_scores_at_856/": "20261013",
-    "https://www.reddit.com/r/Anthropic/comments/1x4kfas/ai_halloween_jack_o_lantern_ai_slop/": "20261013",
-    "https://x.com/AnthropicAI/status/2109795898909950247": "20261013",
-    "https://x.com/trq212/status/2109717295631372628": "20261013",
-    "https://x.com/amorriscode/status/2109761733502075151": "20261013",
-    "https://x.com/amorriscode/status/2109673440047440124": "20261013",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.299": "20261014",
     "https://www.anthropic.com/engineering/redesigning-source-control": "20261014",
     "https://github.com/QingYunA/answer-me-with-html": "20261014",
@@ -1138,6 +1122,13 @@
     "https://x.com/alexalbert__/status/2131429731061146017": "20261212",
     "https://x.com/amorriscode/status/2131126002915152230": "20261212",
     "https://x.com/amorriscode/status/2131083513034060004": "20261212",
-    "https://x.com/ClaudeCodeLog/status/2131563675374743689": "20261212"
+    "https://x.com/ClaudeCodeLog/status/2131563675374743689": "20261212",
+    "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds": "20261213",
+    "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/": "20261213",
+    "https://redline-valley.onrender.com/": "20261213",
+    "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html": "20261213",
+    "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html": "20261213",
+    "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": "20261213",
+    "https://x.com/alistaiir/status/2131560177765851272": "20261213"
   }
 }
