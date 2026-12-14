@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-13T03:02:23.208279",
+  "updated_at": "2026-12-14T03:01:51.829615",
   "days": {
-    "20261206": [
-      "Anthropic 与 OpenAI 联合声明：测试未发布模型时发现互联网密码学弱点",
-      "BBC：Anthropic 投资人警告——若 AI 失控或面临灭绝风险",
-      "Graphify：把代码库变成可查询知识图谱的 Claude Code Skill",
-      "gstack：让 Agent 写出的代码可被信任地交付",
-      "ECC：面向多 Agent 的 Harness 性能优化系统",
-      "LessWrong：Anthropic 并未践行其公开理念"
-    ],
     "20261207": [
       "为 Claude Code 添加信息密度更高的状态栏",
       "Claude 开始用你自己的 Token 帮 Anthropic 准备 Bug 报告"
@@ -65,6 +57,11 @@
     "20261213": [
       "Anthropic 将于 12 月 21 日加入纳斯达克 100",
       "前 OpenAI / Anthropic 安全员工转向立法，约束前东家"
+    ],
+    "20261214": [
+      "科学美国人：OpenAI 与 Anthropic 的「数学军备竞赛」再升级",
+      "Compiled：把你的 Claude Code 年度使用记录做成可分享卡片",
+      "Claude Code 核心团队转发：要不要把 /buddy 加回来？"
     ]
   }
 }

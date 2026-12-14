@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-13T03:02:23.204708",
+  "updated_at": "2026-12-14T03:01:51.828205",
   "urls": {
-    "https://github.com/anthropics/claude-code/releases/tag/v2.1.299": "20261014",
-    "https://www.anthropic.com/engineering/redesigning-source-control": "20261014",
-    "https://github.com/QingYunA/answer-me-with-html": "20261014",
-    "https://www.cityam.com/anthropic-offers-145k-for-london-personal-assistant-amid-ai-agent-boom/": "20261014",
-    "https://github.com/tinyhumansai/openscion": "20261014",
-    "https://www.theguardian.com/technology/2026/oct/13/anthropic-ai-replicators-warning": "20261014",
-    "https://www.reddit.com/r/Anthropic/comments/1x58j9l/the_name_is_half_the_product_distribution/": "20261014",
-    "https://www.reddit.com/r/ClaudeAI/comments/1x4zm61/were_cooked/": "20261014",
-    "https://www.reddit.com/r/Anthropic/comments/1x4xan9/anthropic_says_unkillable_small_models_may_be/": "20261014",
-    "https://www.reddit.com/r/Anthropic/comments/1x51zya/5_hour_and_weekly_usage_nerf/": "20261014",
-    "https://x.com/AnthropicAI/status/2110047081414987957": "20261014",
-    "https://x.com/ClaudeDevs/status/2110128453760815153": "20261014",
-    "https://x.com/bcherny/status/2110073054479143217": "20261014",
-    "https://x.com/trq212/status/2110035114432532654": "20261014",
-    "https://x.com/ClaudeCodeLog/status/2110165874489340147": "20261014",
-    "https://simonwillison.net/2026/Oct/13/web-edit/": "20261014",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.300": "20261015",
     "https://sunshowers.io/posts/anthropic-mononoke/": "20261015",
     "https://www.theregister.com/ai-and-ml/2026/10/13/anthropic-conjures-another-threat-that-doesnt-exist-yet-to-stoke-fears-of-ai-apocalypse/5302866": "20261015",
@@ -1129,6 +1113,13 @@
     "https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html": "20261213",
     "https://finance.yahoo.com/technology/ai/articles/nscale-pauses-construction-major-data-232902967.html": "20261213",
     "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/": "20261213",
-    "https://x.com/alistaiir/status/2131560177765851272": "20261213"
+    "https://x.com/alistaiir/status/2131560177765851272": "20261213",
+    "https://www.anthropic.com/news/2026-usage-policy-update": "20261214",
+    "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/": "20261214",
+    "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/": "20261214",
+    "https://sukipark.com/compiled/": "20261214",
+    "https://finance.yahoo.com/real-estate/articles/anthropic-openai-employees-want-build-200133744.html": "20261214",
+    "https://www.tradingview.com/chart/ANT/UoUK1bQb-ANT-Anthropic-Is-Playing-Chess-While-Wall-Street-Plays-Checker/": "20261214",
+    "https://x.com/bcherny/status/2131891072641155162": "20261214"
   }
 }
