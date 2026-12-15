@@ -1,10 +1,6 @@
 {
-  "updated_at": "2026-12-14T03:01:51.829615",
+  "updated_at": "2026-12-15T03:01:46.005797",
   "days": {
-    "20261207": [
-      "为 Claude Code 添加信息密度更高的状态栏",
-      "Claude 开始用你自己的 Token 帮 Anthropic 准备 Bug 报告"
-    ],
     "20261208": [
       "Claude Code 发布 v2.1.339",
       "《哈利·波特》出版商 Bloomsbury 获 Anthropic 720 万英镑赔付",
@@ -62,6 +58,15 @@
       "科学美国人：OpenAI 与 Anthropic 的「数学军备竞赛」再升级",
       "Compiled：把你的 Claude Code 年度使用记录做成可分享卡片",
       "Claude Code 核心团队转发：要不要把 /buddy 加回来？"
+    ],
+    "20261215": [
+      "Claude Code 发布 v2.1.347：新增 /eval-builder，Auto-compact 后台预写",
+      "用 Claude 自制主屏幕 Widget",
+      "BBC：Anthropic 高管称「我们并不清楚」AI 模型如何工作",
+      "yap-fc：让 Claude Code「打电话」给你，本地语音且无需 API Key",
+      "Pairloom：在 Claude Code 与 Codex 之间切换且不丢上下文",
+      "Claude Docs：上线六天创建超 460 万份文档",
+      "Vite 后门 _sw_RPC 可窃取 Claude Code、Codex 等登录态"
     ]
   }
 }
