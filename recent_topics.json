@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-15T03:01:46.005797",
+  "updated_at": "2026-12-16T03:02:04.040268",
   "days": {
-    "20261208": [
-      "Claude Code 发布 v2.1.339",
-      "《哈利·波特》出版商 Bloomsbury 获 Anthropic 720 万英镑赔付",
-      "路透社：Anthropic CEO 称美国仅应在中国同步放缓时才暂停 AI 研发",
-      "Dario Amodei：长文回应「Anthropic 言行不一」质疑",
-      "Claude Tag 支持只读 GitHub 权限",
-      "Simon Willison：用 Claude Code Remote Control 周末做出 Cohere 实时转写 Web App"
-    ],
     "20261209": [
       "Anthropic 正式禁止用 Claude 研究破解主流加密算法",
       "Claude Code 发布 v2.1.340",
@@ -67,6 +59,17 @@
       "Pairloom：在 Claude Code 与 Codex 之间切换且不丢上下文",
       "Claude Docs：上线六天创建超 460 万份文档",
       "Vite 后门 _sw_RPC 可窃取 Claude Code、Codex 等登录态"
+    ],
+    "20261216": [
+      "Anthropic Institute：多智能体规模化的实证",
+      "Claude Code 发布 v2.1.348",
+      "Claude Code 语音对话进入 beta",
+      "Claude 内 Salesforce 集成正式 GA",
+      "Anthropic、OpenAI、Meta 联手挫败涉俄虚假招聘行动",
+      "报道称《时代》CEO 在 Amodei 获评年度人物前投资 Anthropic",
+      "Anthropic / OpenAI Go SDK 让二进制膨胀约 75 MB",
+      "Claude 桌面端 Broadcast mode 进入 beta",
+      "Claude Science 能力迁入 Claude 主产品"
     ]
   }
 }
