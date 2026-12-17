@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-16T03:02:04.040268",
+  "updated_at": "2026-12-17T03:02:28.107030",
   "days": {
-    "20261209": [
-      "Anthropic 正式禁止用 Claude 研究破解主流加密算法",
-      "Claude Code 发布 v2.1.340",
-      "Claude Tag 正式进入 GA",
-      "Claude Managed Agents 与 Claude Tag 支持 WAG（beta）",
-      "参与黄仁勋听证的参议员与约 120 万美元 Anthropic 关联捐款",
-      "五位美国州级官员要求推迟 Anthropic 纳入指数，理由牵涉 SpaceX 波动",
-      "用户在 Claude 中威胁 Anthropic，公司向旧金山警方移交身份信息",
-      "官方博客：Agent Harness 常见反模式 + 配套 Skill",
-      "Dario Amodei：州级 AI 安全法案开始推进",
-      "用 Claude 助力太阳系外天体发现"
-    ],
     "20261210": [
       "Claude 上线 Explore：发现并 remix 他人分享的 Artifacts",
       "Claude Code 发布 v2.1.341",
@@ -70,6 +58,16 @@
       "Anthropic / OpenAI Go SDK 让二进制膨胀约 75 MB",
       "Claude 桌面端 Broadcast mode 进入 beta",
       "Claude Science 能力迁入 Claude 主产品"
+    ],
+    "20261217": [
+      "Anthropic 与 Arm 推进 Model Hardware Standard，让 AI Agent 安全操控实体设备",
+      "Claude Code 发布 v2.1.349（最新至 v2.1.351）",
+      "Claude for Outlook 正式 GA",
+      "Anthropic Economic Index：AI 已在抬升美国相关行业生产力",
+      "TechCrunch：前研究员宣誓证词称 OpenAI、Anthropic 为竞争放松安全标准",
+      "BBC：Anthropic 联合创始人 Jack Clark 称「奇点」已开始",
+      "Anthropic Rust SDK 进入公开 beta",
+      "ClaudeDevs：工程师几乎不会 Rust，靠 Claude 完成 Messages API 迁移"
     ]
   }
 }
