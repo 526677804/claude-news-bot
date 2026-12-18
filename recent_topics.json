@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-17T03:02:28.107030",
+  "updated_at": "2026-12-18T03:02:04.083488",
   "days": {
-    "20261210": [
-      "Claude 上线 Explore：发现并 remix 他人分享的 Artifacts",
-      "Claude Code 发布 v2.1.341",
-      "Messages API 与 Claude Managed Agents 支持异步工具（Async Tools）",
-      "对齐科学博客：预训练数据可显著加剧模型错位",
-      "华尔街日报：廉价中国开源权重模型正挤压 OpenAI 与 Anthropic",
-      "音乐出版商称 Anthropic CEO 承认批准过 LibGen BT 下载",
-      "Claude 团队：PR 量涨 7 倍，回滚率反而降约三分之二",
-      "Boris Cherny：《纽约时报》谈 Claude Code 与 AI 走向"
-    ],
     "20261211": [
       "Claude Duet 正式退出研究预览",
       "Claude Code 发布 v2.1.345",
@@ -68,6 +58,15 @@
       "BBC：Anthropic 联合创始人 Jack Clark 称「奇点」已开始",
       "Anthropic Rust SDK 进入公开 beta",
       "ClaudeDevs：工程师几乎不会 Rust，靠 Claude 完成 Messages API 迁移"
+    ],
+    "20261218": [
+      "Anthropic 发布 Claude Conjectures：公开数百条分子生物学候选发现，并配套最高约 1 亿美元科研资助",
+      "Claude Code 发布 v2.1.352：堆叠分支一次审完，MCP 可按参数精细授权",
+      "Claude Platform：企业级零数据保留（ZDR）可对外提供，公开 beta 上线",
+      "Claude 桌面端 Quick write 进入 beta：按住快捷键，在几乎任意应用里语音输入或让 Claude 代写",
+      "HN 热议：数学界公开谴责 Alpöge 与 Anthropic「反科学」式发布方式",
+      "ClaudeDevs：模型更强、会话更长之后，该怎么改仓库与工作方式",
+      "Claude Code 桌面端：任务进行中也能即时回复你的消息"
     ]
   }
 }
