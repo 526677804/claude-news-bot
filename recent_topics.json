@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-18T03:02:04.083488",
+  "updated_at": "2026-12-19T03:02:34.000381",
   "days": {
-    "20261211": [
-      "Claude Duet 正式退出研究预览",
-      "Claude Code 发布 v2.1.345",
-      "Anthropic 更新 2026 年 8 月 Risk Report：重新评估自动化 AI 研究与错位风险",
-      "49 万人告诉 Anthropic：他们希望 AI 怎样改变生活",
-      "Nscale 暂停为 Anthropic 建设的数据中心项目",
-      "美国 CFTC 拟不经公开竞标采购 Anthropic Claude 服务",
-      "The Verge：对话 Anthropic「奇特」公司治理结构的设计者",
-      "Claude Approvals 配置指南（Team / Enterprise beta）"
-    ],
     "20261212": [
       "Claude Code 发布 v2.1.346",
       "Anthropic 推出播客《Inside Anthropic》",
@@ -67,6 +57,15 @@
       "HN 热议：数学界公开谴责 Alpöge 与 Anthropic「反科学」式发布方式",
       "ClaudeDevs：模型更强、会话更长之后，该怎么改仓库与工作方式",
       "Claude Code 桌面端：任务进行中也能即时回复你的消息"
+    ],
+    "20261219": [
+      "Anthropic 开源 Rattle：面向 AI 写代码场景的形式化验证语言",
+      "FlashProve 更新：可证明推理原型效率最高提升约 30 倍",
+      "Claude Code 发布 v2.1.353：MCP 服务器 Skills 正式可用",
+      "Claude Code Projects 近几周更新集中盘点",
+      "TechCrunch：Anthropic 想给 AI 发展踩刹车，华尔街押注加速",
+      "ClaudeDevs：并行开发时，先让 Claude 自审改动再交给人看",
+      "艺术家 Boris Acket 用 Claude Code 预演 EINDER 装置中的织物运动"
     ]
   }
 }
