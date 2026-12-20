@@ -157,11 +157,15 @@ def test_twitter(timeout):
 
 
 def test_twitter_api(timeout):
-    """测试 X (Twitter) via twitterapi.io（主途径）"""
-    from fetch_news import load_env_var
+    """使用与采集器相同的优先顺序测试 X API。"""
+    from fetch_news import load_env_var, fetch_sorsa_page
+    sorsa_key = load_env_var('SORSA_API_KEY').strip()
+    if sorsa_key:
+        tweets = fetch_sorsa_page('claudeai', sorsa_key, timeout)
+        return [{'title': t['text'][:80], 'url': t['url']} for t in tweets[:5]]
     api_key = load_env_var('TWITTERAPI_IO_KEY')
     if not api_key:
-        raise Exception('未配置 TWITTERAPI_IO_KEY（写入 .env 文件或环境变量）')
+        raise Exception('未配置 SORSA_API_KEY 或旧版 TWITTERAPI_IO_KEY')
     resp = requests.get(
         'https://api.twitterapi.io/twitter/user/last_tweets',
         params={'userName': 'claudeai'},
@@ -219,7 +223,7 @@ def main():
         ("The Verge", test_theverge),
         ("Ars Technica", test_arstechnica),
         ("Reddit (RSS)", test_reddit),
-        ("X (Twitter) via twitterapi.io", test_twitter_api),
+        ("X (Twitter) via API", test_twitter_api),
         ("X (Twitter) via nitter (回退)", test_twitter),
         ("Simon Willison 博客", test_simonwillison),
     ]
