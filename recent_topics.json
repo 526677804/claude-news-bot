@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-19T03:02:34.000381",
+  "updated_at": "2026-12-20T03:01:27.420061",
   "days": {
-    "20261212": [
-      "Claude Code 发布 v2.1.346",
-      "Anthropic 推出播客《Inside Anthropic》",
-      "Claude 状态页改用「请求成功率」衡量可用性",
-      "路透社：Anthropic CEO Dario Amodei 当选《时代》年度人物",
-      "Fardesk：用手机管理本机 Claude Code 会话",
-      "HN 热议：TRACE 法案与开源模型管控争议",
-      "Claude Code 团队澄清：沙箱是安全网，不是安全边界"
-    ],
     "20261213": [
       "Anthropic 将于 12 月 21 日加入纳斯达克 100",
       "前 OpenAI / Anthropic 安全员工转向立法，约束前东家"
@@ -66,6 +57,10 @@
       "TechCrunch：Anthropic 想给 AI 发展踩刹车，华尔街押注加速",
       "ClaudeDevs：并行开发时，先让 Claude 自审改动再交给人看",
       "艺术家 Boris Acket 用 Claude Code 预演 EINDER 装置中的织物运动"
+    ],
+    "20261220": [
+      "Anthropic 将限制下一代 Opus 协助 LLM 预训练研究",
+      "别再按 Claude API 标价买单"
     ]
   }
 }
