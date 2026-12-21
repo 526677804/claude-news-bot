@@ -1,10 +1,6 @@
 {
-  "updated_at": "2026-12-20T03:01:27.420061",
+  "updated_at": "2026-12-21T03:02:09.068783",
   "days": {
-    "20261213": [
-      "Anthropic 将于 12 月 21 日加入纳斯达克 100",
-      "前 OpenAI / Anthropic 安全员工转向立法，约束前东家"
-    ],
     "20261214": [
       "科学美国人：OpenAI 与 Anthropic 的「数学军备竞赛」再升级",
       "Compiled：把你的 Claude Code 年度使用记录做成可分享卡片",
@@ -61,6 +57,12 @@
     "20261220": [
       "Anthropic 将限制下一代 Opus 协助 LLM 预训练研究",
       "别再按 Claude API 标价买单"
+    ],
+    "20261221": [
+      "Lex Fridman 对话 Claude Code 负责人 Boris Cherny 与平台工程负责人 Katelyn Lesse",
+      "Anthropic 提出嵌入独立评估机构的七项立法原则",
+      "Hacker News 热议：从网站屏蔽 Anthropic 流量",
+      "长文：Anthropic 正把安全护栏做成可立法、可用密码学核验的体系"
     ]
   }
 }
