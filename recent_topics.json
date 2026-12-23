@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-22T03:02:21.808453",
+  "updated_at": "2026-12-23T03:02:18.847981",
   "days": {
-    "20261215": [
-      "Claude Code 发布 v2.1.347：新增 /eval-builder，Auto-compact 后台预写",
-      "用 Claude 自制主屏幕 Widget",
-      "BBC：Anthropic 高管称「我们并不清楚」AI 模型如何工作",
-      "yap-fc：让 Claude Code「打电话」给你，本地语音且无需 API Key",
-      "Pairloom：在 Claude Code 与 Codex 之间切换且不丢上下文",
-      "Claude Docs：上线六天创建超 460 万份文档",
-      "Vite 后门 _sw_RPC 可窃取 Claude Code、Codex 等登录态"
-    ],
     "20261216": [
       "Anthropic Institute：多智能体规模化的实证",
       "Claude Code 发布 v2.1.348",
@@ -66,6 +57,14 @@
       "Claude 宪法更新为 v2：更短，并补上自主与多智能体协作规范",
       "HN 热议：希望 Anthropic 不要终结我们的好运",
       "Boris Cherny：我们正在进入「软件奇点」"
+    ],
+    "20261223": [
+      "Anthropic 公开 crypto-notes：数百篇由 Claude 署名的密码学研究笔记",
+      "Claude Opus 5.6 的数据保留规则进一步说明",
+      "Claude Code 发布 v2.1.355 与 v2.1.356",
+      "llm-anthropic 0.32：接入 Opus 5.6 与 Sonnet 5.6",
+      "HN 热议：Claude Code 用户开始讨论迁出与取消 Max 订阅",
+      "社区审计 Rattle：约七成代码来自开源移植与形式化规范"
     ]
   }
 }
