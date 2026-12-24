@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-23T03:02:18.847981",
+  "updated_at": "2026-12-24T03:01:53.989701",
   "days": {
-    "20261216": [
-      "Anthropic Institute：多智能体规模化的实证",
-      "Claude Code 发布 v2.1.348",
-      "Claude Code 语音对话进入 beta",
-      "Claude 内 Salesforce 集成正式 GA",
-      "Anthropic、OpenAI、Meta 联手挫败涉俄虚假招聘行动",
-      "报道称《时代》CEO 在 Amodei 获评年度人物前投资 Anthropic",
-      "Anthropic / OpenAI Go SDK 让二进制膨胀约 75 MB",
-      "Claude 桌面端 Broadcast mode 进入 beta",
-      "Claude Science 能力迁入 Claude 主产品"
-    ],
     "20261217": [
       "Anthropic 与 Arm 推进 Model Hardware Standard，让 AI Agent 安全操控实体设备",
       "Claude Code 发布 v2.1.349（最新至 v2.1.351）",
@@ -65,6 +54,15 @@
       "llm-anthropic 0.32：接入 Opus 5.6 与 Sonnet 5.6",
       "HN 热议：Claude Code 用户开始讨论迁出与取消 Max 订阅",
       "社区审计 Rattle：约七成代码来自开源移植与形式化规范"
+    ],
+    "20261224": [
+      "METR 发布对 Anthropic 智能体管控与监控系统的独立评估",
+      "Claude 3D Builds 进入 beta",
+      "Claude 浏览器任务支持保存网站登录",
+      "Claude Code 发布 v2.1.357",
+      "HN 热议：Opus 5.6 系统卡披露预训练数据过滤类别",
+      "数学家 David Jordan 与 Anthropic 用 Lean 形式化量子拓扑",
+      "物理学家 Ben Safdi 讲述用 Claude 推进暗物质研究"
     ]
   }
 }
