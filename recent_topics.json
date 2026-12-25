@@ -1,16 +1,6 @@
 {
-  "updated_at": "2026-12-24T03:01:53.989701",
+  "updated_at": "2026-12-25T03:01:20.511040",
   "days": {
-    "20261217": [
-      "Anthropic 与 Arm 推进 Model Hardware Standard，让 AI Agent 安全操控实体设备",
-      "Claude Code 发布 v2.1.349（最新至 v2.1.351）",
-      "Claude for Outlook 正式 GA",
-      "Anthropic Economic Index：AI 已在抬升美国相关行业生产力",
-      "TechCrunch：前研究员宣誓证词称 OpenAI、Anthropic 为竞争放松安全标准",
-      "BBC：Anthropic 联合创始人 Jack Clark 称「奇点」已开始",
-      "Anthropic Rust SDK 进入公开 beta",
-      "ClaudeDevs：工程师几乎不会 Rust，靠 Claude 完成 Messages API 迁移"
-    ],
     "20261218": [
       "Anthropic 发布 Claude Conjectures：公开数百条分子生物学候选发现，并配套最高约 1 亿美元科研资助",
       "Claude Code 发布 v2.1.352：堆叠分支一次审完，MCP 可按参数精细授权",
@@ -63,6 +53,12 @@
       "HN 热议：Opus 5.6 系统卡披露预训练数据过滤类别",
       "数学家 David Jordan 与 Anthropic 用 Lean 形式化量子拓扑",
       "物理学家 Ben Safdi 讲述用 Claude 推进暗物质研究"
+    ],
+    "20261225": [
+      "METR 发布对 Anthropic 模型「最坏情况失对齐」的独立评估",
+      "Claude Code 发布 v2.1.358",
+      "社区热议：Anthropic 或已就 8 条生物学猜想提交专利申请",
+      "HN 热议：Max 用户称付款后账户被锁且拒绝退款"
     ]
   }
 }

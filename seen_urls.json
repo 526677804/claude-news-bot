@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-24T03:01:53.988332",
+  "updated_at": "2026-12-25T03:01:20.509616",
   "urls": {
-    "https://www.anthropic.com/news/policy": "20261025",
-    "https://twitter.com/chrislakin/status/2113358733548081528": "20261025",
-    "https://news.ycombinator.com/item?id=50219641": "20261025",
-    "https://www.youtube.com/watch?v=zONGVaONKe8": "20261025",
-    "https://x.com/i/trending/2113887405459546296": "20261025",
-    "https://www.ft.com/content/df70bf20-e809-48d0-8485-f8f514a7fbc4": "20261025",
-    "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/": "20261025",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xenvvi/claude_saved_me_from_septic_shock/": "20261025",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xemw8i/samsung_decided_to_cut_my_washing_machine_from/": "20261025",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xe7jz9/quite_the_statement_from_anthropics_head_of/": "20261025",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xe9hz7/what_to_do_with_practically_unlimited_access_to/": "20261025",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xe9sri/this_is_not_a_masterpiece_its_a_claudesterpiece/": "20261025",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xep1m5/opus_46_got_me_through_cancer_id_like_to_help_it/": "20261025",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xemplm/i_got_claude_to_play_ultima_online_with_me_after/": "20261025",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xe7kwg/built_a_downhill_skateboarding_game_with_claude/": "20261025",
-    "https://x.com/trq212/status/2113844051938054167": "20261025",
-    "https://x.com/amorriscode/status/2113972174524674247": "20261025",
-    "https://x.com/trq212/status/2114082421012619611": "20261025",
-    "https://x.com/alexalbert__/status/2114052900045590580": "20261025",
-    "https://x.com/ClaudeCodeLog/status/2113743932165177835": "20261025",
     "https://minimaxir.com/2026/10/cheap-llms/": "20261026",
     "https://www.hollywoodreporter.com/music/music-industry-news/anthropic-elvis-presley-lawsuit-ai-1236739617/": "20261026",
     "https://www.billboard.com/pro/elvis-presley-estate-sues-suno-anthropic/": "20261026",
@@ -1057,6 +1037,13 @@
     "https://x.com/claudeai/status/2135828725987987575": "20261224",
     "https://x.com/claudeai/status/2135497794446372898": "20261224",
     "https://x.com/claudeai/status/2135407515081064800": "20261224",
-    "https://simonwillison.net/2026/Dec/23/boris-cherny/": "20261224"
+    "https://simonwillison.net/2026/Dec/23/boris-cherny/": "20261224",
+    "https://www.anthropic.com/news/piloting-a-speed-limit": "20261225",
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.358": "20261225",
+    "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf": "20261225",
+    "https://twitter.com/choblin29/status/2135375741286338975": "20261225",
+    "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/": "20261225",
+    "https://twitter.com/bgurley/status/2135557879604343046": "20261225",
+    "https://x.com/saprmarks/status/2135505055453478912": "20261225"
   }
 }
