@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-25T03:01:20.511040",
+  "updated_at": "2026-12-26T03:01:46.092182",
   "days": {
-    "20261218": [
-      "Anthropic 发布 Claude Conjectures：公开数百条分子生物学候选发现，并配套最高约 1 亿美元科研资助",
-      "Claude Code 发布 v2.1.352：堆叠分支一次审完，MCP 可按参数精细授权",
-      "Claude Platform：企业级零数据保留（ZDR）可对外提供，公开 beta 上线",
-      "Claude 桌面端 Quick write 进入 beta：按住快捷键，在几乎任意应用里语音输入或让 Claude 代写",
-      "HN 热议：数学界公开谴责 Alpöge 与 Anthropic「反科学」式发布方式",
-      "ClaudeDevs：模型更强、会话更长之后，该怎么改仓库与工作方式",
-      "Claude Code 桌面端：任务进行中也能即时回复你的消息"
-    ],
     "20261219": [
       "Anthropic 开源 Rattle：面向 AI 写代码场景的形式化验证语言",
       "FlashProve 更新：可证明推理原型效率最高提升约 30 倍",
@@ -59,6 +50,12 @@
       "Claude Code 发布 v2.1.358",
       "社区热议：Anthropic 或已就 8 条生物学猜想提交专利申请",
       "HN 热议：Max 用户称付款后账户被锁且拒绝退款"
+    ],
+    "20261226": [
+      "Anthropic 研究员确认：Opus 5.6 对规则与护栏过度谨慎",
+      "Ask HN：关闭训练授权后，对话记录是否仍会被用来搭建强化学习环境？",
+      "Opus 5.6 把同一段 synthwave 场景写到浏览器和复古主机上",
+      "Alex Albert：给讲解视频加一句提示，能让 Opus 5.6 讲得更清楚"
     ]
   }
 }
