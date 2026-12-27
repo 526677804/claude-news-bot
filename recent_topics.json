@@ -1,15 +1,6 @@
 {
-  "updated_at": "2026-12-26T03:01:46.092182",
+  "updated_at": "2026-12-27T03:01:59.661343",
   "days": {
-    "20261219": [
-      "Anthropic 开源 Rattle：面向 AI 写代码场景的形式化验证语言",
-      "FlashProve 更新：可证明推理原型效率最高提升约 30 倍",
-      "Claude Code 发布 v2.1.353：MCP 服务器 Skills 正式可用",
-      "Claude Code Projects 近几周更新集中盘点",
-      "TechCrunch：Anthropic 想给 AI 发展踩刹车，华尔街押注加速",
-      "ClaudeDevs：并行开发时，先让 Claude 自审改动再交给人看",
-      "艺术家 Boris Acket 用 Claude Code 预演 EINDER 装置中的织物运动"
-    ],
     "20261220": [
       "Anthropic 将限制下一代 Opus 协助 LLM 预训练研究",
       "别再按 Claude API 标价买单"
@@ -56,6 +47,12 @@
       "Ask HN：关闭训练授权后，对话记录是否仍会被用来搭建强化学习环境？",
       "Opus 5.6 把同一段 synthwave 场景写到浏览器和复古主机上",
       "Alex Albert：给讲解视频加一句提示，能让 Opus 5.6 讲得更清楚"
+    ],
+    "20261227": [
+      "Anthropic 宣布将 Agent Skills 捐赠给 Agentic AI Foundation",
+      "26 岁攻击者被指使用 Claude Code 与 Artex 入侵多家韩国银行",
+      "数学界呼吁抵制 Anthropic 研究员，质疑相关形式化证明为「Leanslop」",
+      "蚂蚁集团发布新 AI 模型，许可证条款明确禁止 Anthropic 使用"
     ]
   }
 }
