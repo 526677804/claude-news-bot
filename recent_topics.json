@@ -1,10 +1,6 @@
 {
-  "updated_at": "2026-12-27T03:01:59.661343",
+  "updated_at": "2026-12-28T03:02:07.194429",
   "days": {
-    "20261220": [
-      "Anthropic 将限制下一代 Opus 协助 LLM 预训练研究",
-      "别再按 Claude API 标价买单"
-    ],
     "20261221": [
       "Lex Fridman 对话 Claude Code 负责人 Boris Cherny 与平台工程负责人 Katelyn Lesse",
       "Anthropic 提出嵌入独立评估机构的七项立法原则",
@@ -53,6 +49,11 @@
       "26 岁攻击者被指使用 Claude Code 与 Artex 入侵多家韩国银行",
       "数学界呼吁抵制 Anthropic 研究员，质疑相关形式化证明为「Leanslop」",
       "蚂蚁集团发布新 AI 模型，许可证条款明确禁止 Anthropic 使用"
+    ],
+    "20261228": [
+      "Anthropic 员工涉「Claude 在特定情况下应被允许致死」言论引发争议",
+      "Boris Cherny 分享面向大型存量代码库的实用提示词",
+      "WIRED 实测：用 Claude 生成多个个性化手机小组件"
     ]
   }
 }
