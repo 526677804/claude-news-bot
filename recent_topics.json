@@ -1,12 +1,6 @@
 {
-  "updated_at": "2026-12-28T03:02:07.194429",
+  "updated_at": "2026-12-29T03:00:56.552444",
   "days": {
-    "20261221": [
-      "Lex Fridman 对话 Claude Code 负责人 Boris Cherny 与平台工程负责人 Katelyn Lesse",
-      "Anthropic 提出嵌入独立评估机构的七项立法原则",
-      "Hacker News 热议：从网站屏蔽 Anthropic 流量",
-      "长文：Anthropic 正把安全护栏做成可立法、可用密码学核验的体系"
-    ],
     "20261222": [
       "Anthropic 正式发布 Claude Opus 5.6 与 Sonnet 5.6",
       "Anthropic 公布 AI 自我改进「限速」试点结果",
@@ -54,6 +48,11 @@
       "Anthropic 员工涉「Claude 在特定情况下应被允许致死」言论引发争议",
       "Boris Cherny 分享面向大型存量代码库的实用提示词",
       "WIRED 实测：用 Claude 生成多个个性化手机小组件"
+    ],
+    "20261229": [
+      "Claude 桌面应用「反欺诈设备检测」测试有新说明",
+      "HN 热议：Anthropic 被指窃取研究者成果并封禁其账号",
+      "「Fraude」：社区网站自称 Anthropic「耻辱墙」"
     ]
   }
 }

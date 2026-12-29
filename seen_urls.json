@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-28T03:02:07.193383",
+  "updated_at": "2026-12-29T03:00:56.551370",
   "urls": {
-    "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust": "20261029",
-    "https://twitter.com/coolerwave/status/2115393243458207755": "20261029",
-    "https://www.theregister.com/ai-and-ml/2026/10/27/anthropic-now-lets-claude-users-jump-out-of-plane-without-parachute/5305807": "20261029",
-    "https://github.com/chen-985211/cleancode": "20261029",
-    "https://www.reuters.com/technology/who-controls-powerful-ai-anthropic-has-plan-long-after-its-leaders-depart-2026-10-27/": "20261029",
-    "https://www.bloomberg.com/news/articles/2026-10-28/banks-shelve-bond-sale-for-anthropic-tied-texas-data-center": "20261029",
-    "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/": "20261029",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xi1yek/show_us_what_youve_created_with_claude/": "20261029",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xhu9ez/google_introduced_gemini_4_carbon_allegedly_the/": "20261029",
-    "https://www.reddit.com/r/Anthropic/comments/1xhw32a/google_has_beaten_anthrophic_for_the_first_time/": "20261029",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xi0lyr/psa_rea_taught_claude_how_to_read_binaries_now/": "20261029",
-    "https://www.reddit.com/r/Anthropic/comments/1xhsnmu/exopenai_researcher_anthropic_is_massively/": "20261029",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xhp4o7/is_claude_pro_actually_worth_it_or_is_the_free/": "20261029",
-    "https://www.reddit.com/r/Anthropic/comments/1xi1974/hitting_limits_faster/": "20261029",
-    "https://x.com/claudeai/status/2115467192276025500": "20261029",
-    "https://x.com/bcherny/status/2115491259381072269": "20261029",
-    "https://x.com/trq212/status/2115544056038350960": "20261029",
-    "https://x.com/trq212/status/2115493334324310463": "20261029",
-    "https://x.com/lydiahallie/status/2115533617984401464": "20261029",
-    "https://x.com/lydiahallie/status/2115615769048625182": "20261029",
-    "https://x.com/amorriscode/status/2115586119236796435": "20261029",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.314": "20261030",
     "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce": "20261030",
     "https://news.ycombinator.com/item?id=50286306": "20261030",
@@ -1006,6 +985,11 @@
     "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/": "20261228",
     "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment": "20261228",
     "https://x.com/WIRED/status/2137135492172742903": "20261228",
-    "https://x.com/bcherny/status/2136982002243101156": "20261228"
+    "https://x.com/bcherny/status/2136982002243101156": "20261228",
+    "https://twitter.com/centendwiz/status/2137249654743941211": "20261229",
+    "https://edison-land.github.io/fraude/?lang=en": "20261229",
+    "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/": "20261229",
+    "https://twitter.com/mgrczyk/status/2136614860826067238": "20261229",
+    "https://x.com/addyosmani/status/2137717905844519226": "20261229"
   }
 }
