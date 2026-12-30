@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-29T03:00:56.552444",
+  "updated_at": "2026-12-30T03:01:46.826746",
   "days": {
-    "20261222": [
-      "Anthropic 正式发布 Claude Opus 5.6 与 Sonnet 5.6",
-      "Anthropic 公布 AI 自我改进「限速」试点结果",
-      "Anthropic 发布对齐训练与评估方法技术综述",
-      "Claude 宪法更新为 v2：更短，并补上自主与多智能体协作规范",
-      "HN 热议：希望 Anthropic 不要终结我们的好运",
-      "Boris Cherny：我们正在进入「软件奇点」"
-    ],
     "20261223": [
       "Anthropic 公开 crypto-notes：数百篇由 Claude 署名的密码学研究笔记",
       "Claude Opus 5.6 的数据保留规则进一步说明",
@@ -53,6 +45,11 @@
       "Claude 桌面应用「反欺诈设备检测」测试有新说明",
       "HN 热议：Anthropic 被指窃取研究者成果并封禁其账号",
       "「Fraude」：社区网站自称 Anthropic「耻辱墙」"
+    ],
+    "20261230": [
+      "Anthropic 移除 Claude 桌面端静默扫描设备的模块",
+      "为何 Anthropic 是一家糟糕的公司",
+      "账号被安全审查标记后，关闭训练授权仍可能失效"
     ]
   }
 }
