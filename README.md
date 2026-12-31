@@ -271,7 +271,7 @@ class NewsItem:
 | `fetch_arstechnica` | Ars Technica | ✅ 正常 | RSS |
 | `fetch_reddit` | Reddit | ✅ 正常 | RSS 端点 + 浏览器 UA（JSON API 已被封） |
 | `fetch_v2ex` | V2EX | 🚫 已禁用 | 国内源，按需求禁用 |
-| `fetch_twitter` | X (Twitter) | ✅ 正常 | twitterapi.io（主）+ nitter RSS（回退），19 个账号分 4 组 |
+| `fetch_twitter` | X (Twitter) | 可选 | Sorsa API + nitter RSS（回退），19 个账号分 4 组 |
 | `fetch_kol_blogs` | KOL 博客 | ✅ 正常 | RSS（当前含 Simon Willison） |
 
 **X (Twitter) 账号分组：**
@@ -285,11 +285,10 @@ class NewsItem:
 推文只保留 `max_age_hours`（默认 36 小时）内的内容，自动跳过回复，nitter 链接转回 x.com 原始链接。
 
 **X 采集途径（双通道）：**
-1. **主途径：twitterapi.io**（第三方数据 API，按量计费约 $0.15/千条；本项目 19 个账号每日一拉约 380 条/天，月成本不到 2 美元）
-   - 注册 https://twitterapi.io/ 获取 API Key
-   - 把 Key 写入项目目录的 `.env` 文件（参考 `.env.example`）或环境变量 `TWITTERAPI_IO_KEY`
-   - API 途径额外提供互动数据（点赞/转发），会作为热度加分（封顶 +20）
-   - twitterapi.io 对低价套餐有 QPS 限流，代码内置 429 退避重试（最多 3 次），单账号重试后仍失败才回退 nitter
+1. **可选：Sorsa API**（只读，按请求计费）
+   - [TwitterAPI.io](https://twitterapi.io/) 已停止服务。按[迁移说明](https://api.sorsa.io/migrate-from-twitterapi-io)申请独立密钥，保存到本地 `.env` 或环境变量 `SORSA_API_KEY`，不要复用旧密钥。
+   - 每次采集每个账号只请求第一页（最多 20 条），保留时间过滤和互动加分。单账号请求失败时直接尝试 RSS。
+   - 配置 Sorsa 后，即使同时设置旧的 `TWITTERAPI_IO_KEY` 也不会请求旧接口。
 2. **回退途径：nitter RSS**（免费）：API 未配置、单账号失败、或 API 成功但返回空（部分 bot 账号在 twitterapi.io 无数据）时自动回退，实例列表见 `sources.twitter.nitter_instances`
 
 **采集失败告警：** X 源全部账号采集失败（API 和 nitter 都不可用）、或部分失败且当日 0 条时，自动私信告警管理员，避免静默失效。
@@ -456,7 +455,7 @@ Actions 中 AI 的三种结局：写出日报则推群；AI 判断当天没有�
 - 需要在仓库 **Settings → Secrets and variables → Actions** 配置 secret：
   - `LARK_APP_ID`：飞书应用 App ID（必需）
   - `LARK_APP_SECRET`：飞书应用 App Secret（必需）
-  - `TWITTERAPI_IO_KEY`：twitterapi.io 的 API Key（必需）
+  - `SORSA_API_KEY`：可选。如需在 Actions 中使用，请在采集步骤的 env 中添加 `SORSA_API_KEY: ${{ secrets.SORSA_API_KEY }}`。
   - `CURSOR_API_KEY`：Cursor API Key，用于 AI 整理（必需，需付费计划账号签发；缺失或失效时当天不推送并私信管理员）
 - 优势：公开仓库 Actions 免费无限量；runner 在海外，所有海外信息源直连；全 bot 身份认证无需扫码，天然适配 CI
 - 注意：Actions cron 有 3~15 分钟浮动；每次运行的 raw/news 产物会归档为 artifact 保留 14 天
@@ -471,7 +470,7 @@ sudo bash deploy/setup.sh
 
 部署前置条件（setup.sh 会检查并提示）：
 1. `lark-cli` 已安装，`config init` 完成，且用户身份有 `im:message.send_as_user` scope
-2. `.env` 已配置 `TWITTERAPI_IO_KEY`
+2. 如需使用 API，在本地 `.env` 配置 `SORSA_API_KEY`。
 3. 部署后运行 `python3 test_sources.py` 复测所有信息源连通性
 
 #### 方式三：豆包定时任务（已于 2026-08-04 停用）
@@ -509,7 +508,7 @@ systemctl status claude-news-bot
 - 失败告警
 
 ### ⚠️ 注意事项
-- **X (Twitter)**：主途径 twitterapi.io 需要配置 API Key（见 `.env.example`），未配置时回退 nitter RSS；nitter 可用实例只有 nitter.net 和 nitter.perennialte.ch 两个，全部失效时会触发管理员告警；@neilhtennek 的 RSS 在两个 nitter 实例上都是 404（账号受限，网页版正常），配置 API Key 后可正常采集
+- **X (Twitter)**：未配置 API 时只使用 nitter RSS。所有来源均不可用时，管理员会收到采集告警。
 - **Reddit**：JSON API 已被封，RSS 可用但限流严格（429），已加 30 秒退避重试
 
 ### 🚫 已禁用/暂停的功能
@@ -550,7 +549,7 @@ systemctl status claude-news-bot
 ## 🎯 后续优化方向
 
 ### 高优先级
-1. **配置 twitterapi.io API Key**（注册后写入 `.env`，X 采集即切换到主途径）
+1. **核对 X 采集配置**（切换密钥后使用 `test_sources.py` 验证，测试会消耗请求额度）
 
 2. **提升部署稳定性**
    - 部署到独立服务器

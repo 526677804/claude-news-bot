@@ -440,6 +440,41 @@ def fetch_v2ex(keywords: List[str], nodes: List[str]) -> List[NewsItem]:
 TWITTER_STATS = {'total_accounts': 0, 'failed_accounts': 0, 'method': ''}
 
 
+def fetch_sorsa_page(account: str, key: str, timeout: int) -> List[dict]:
+    """每个账号只取一页，保留原有的时间过滤、互动评分和 RSS 回退。"""
+    handle = account.lstrip('@')
+    response = requests.post(
+        'https://api.sorsa.io/v3/user-tweets',
+        json={'username': handle, 'with_replies': False},
+        headers={'ApiKey': key}, timeout=timeout, allow_redirects=False,
+    )
+    if response.status_code != 200:
+        raise RuntimeError(f'Sorsa HTTP {response.status_code}')
+    payload = response.json()
+    if not isinstance(payload, dict) or not isinstance(payload.get('tweets'), list):
+        raise ValueError('Sorsa 返回的推文列表格式不正确')
+
+    tweets = []
+    seen = set()
+    for post in payload['tweets']:
+        if not isinstance(post, dict) or post.get('is_reply') or post.get('retweeted_status'):
+            continue
+        tweet_id = post.get('id')
+        text = post.get('full_text')
+        if not isinstance(tweet_id, str) or not tweet_id.isdigit() or tweet_id in seen:
+            continue
+        if not isinstance(text, str) or not text.strip():
+            continue
+        seen.add(tweet_id)
+        tweets.append({
+            'text': text, 'url': f'https://x.com/{handle}/status/{tweet_id}',
+            'createdAt': post.get('created_at') or '',
+            'likeCount': post.get('likes_count') or 0,
+            'retweetCount': post.get('retweet_count') or 0,
+        })
+    return tweets
+
+
 def fetch_tweets_via_api(account: str, api_cfg: dict, api_key: str,
                          max_age_hours: int) -> List[dict]:
     """
@@ -468,7 +503,10 @@ def fetch_tweets_via_api(account: str, api_cfg: dict, api_key: str,
     
     # 实际返回中 tweets 可能在顶层或 data 内，两种都兼容
     tweets = data.get('tweets') or data.get('data', {}).get('tweets') or []
-    
+    return normalize_timeline(tweets, max_age_hours)
+
+
+def normalize_timeline(tweets: List[dict], max_age_hours: int) -> List[dict]:
     results = []
     now = datetime.now(timezone.utc)
     for tw in tweets:
@@ -544,17 +582,21 @@ def fetch_tweets_via_nitter(account: str, instances: List[str],
 def fetch_twitter(keywords: List[str], twitter_config: dict) -> List[NewsItem]:
     """
     从 X (Twitter) 采集指定账号的推文
-    优先走 twitterapi.io（需配置 API key），失败或未配置时回退 nitter RSS
+    配置独立 SORSA_API_KEY 后优先使用 Sorsa，采集失败或无数据时回退 nitter RSS
     账号按分组配置：官方/核心团队不做关键词过滤，创始人/研究员按关键词过滤
     """
     items = []
     api_cfg = twitter_config.get('api_provider', {})
-    api_key = load_env_var(api_cfg.get('api_key_env', 'TWITTERAPI_IO_KEY')) if api_cfg else ''
+    sorsa_key = load_env_var('SORSA_API_KEY').strip()
+    api_key = load_env_var(api_cfg.get('api_key_env', 'TWITTERAPI_IO_KEY')) if api_cfg and not sorsa_key else ''
     instances = twitter_config.get('nitter_instances', ['https://nitter.net'])
     max_age_hours = twitter_config.get('max_age_hours', 36)
     account_groups = twitter_config.get('account_groups', {})
     
-    if api_key:
+    if sorsa_key:
+        print("   使用 Sorsa 采集（nitter 作为回退）")
+        TWITTER_STATS['method'] = 'sorsa'
+    elif api_key:
         print(f"   使用 {api_cfg.get('name', 'API')} 采集（nitter 作为回退）")
         TWITTER_STATS['method'] = 'api'
     else:
@@ -573,9 +615,13 @@ def fetch_twitter(keywords: List[str], twitter_config: dict) -> List[NewsItem]:
             TWITTER_STATS['total_accounts'] += 1
             tweets = None
             
-            if api_key:
+            if sorsa_key or api_key:
                 try:
-                    tweets = fetch_tweets_via_api(account, api_cfg, api_key, max_age_hours)
+                    if sorsa_key:
+                        page = fetch_sorsa_page(account, sorsa_key, 20)
+                        tweets = normalize_timeline(page, max_age_hours)
+                    else:
+                        tweets = fetch_tweets_via_api(account, api_cfg, api_key, max_age_hours)
                     # API 对部分账号（如自动化 bot）会成功返回空列表，用 nitter 双确认
                     if not tweets:
                         tweets = None
@@ -857,7 +903,7 @@ def main():
             if failed >= total:
                 send_admin_alert(config,
                     f"X 信息源采集全部失败（{failed}/{total} 个账号，方式：{TWITTER_STATS['method']}），"
-                    f"twitterapi.io 和 nitter 可能都已失效。")
+                    "请检查 X 数据源配置和 nitter 服务。")
             elif failed > 0 and len(items) == 0:
                 send_admin_alert(config,
                     f"X 信息源采集 0 条，且 {failed}/{total} 个账号采集失败（方式：{TWITTER_STATS['method']}），"
