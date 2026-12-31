@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-30T03:01:46.826746",
+  "updated_at": "2026-12-31T03:02:20.593428",
   "days": {
-    "20261223": [
-      "Anthropic 公开 crypto-notes：数百篇由 Claude 署名的密码学研究笔记",
-      "Claude Opus 5.6 的数据保留规则进一步说明",
-      "Claude Code 发布 v2.1.355 与 v2.1.356",
-      "llm-anthropic 0.32：接入 Opus 5.6 与 Sonnet 5.6",
-      "HN 热议：Claude Code 用户开始讨论迁出与取消 Max 订阅",
-      "社区审计 Rattle：约七成代码来自开源移植与形式化规范"
-    ],
     "20261224": [
       "METR 发布对 Anthropic 智能体管控与监控系统的独立评估",
       "Claude 3D Builds 进入 beta",
@@ -50,6 +42,12 @@
       "Anthropic 移除 Claude 桌面端静默扫描设备的模块",
       "为何 Anthropic 是一家糟糕的公司",
       "账号被安全审查标记后，关闭训练授权仍可能失效"
+    ],
+    "20261231": [
+      "Dario Amodei：Anthropic 将安全定为新年最高优先级",
+      "《纽约时报》：SpaceX 被指使用 Anthropic AI 训练 Grok",
+      "开发者称 Claude Opus 5.6 按自身伦理判断静默破坏项目",
+      "AI 研究者称 Anthropic 拒绝退还 10 万美元"
     ]
   }
 }
