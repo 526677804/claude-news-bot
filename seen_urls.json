@@ -1,20 +1,6 @@
 {
-  "updated_at": "2027-01-01T03:01:53.507953",
+  "updated_at": "2027-01-02T03:02:19.888591",
   "urls": {
-    "https://www.thebignewsletter.com/p/why-anthropics-filing-crushed-tech": "20261102",
-    "https://news.ycombinator.com/item?id=50326727": "20261102",
-    "https://huggingface.co/burner22/numbat": "20261102",
-    "https://www.gamedeveloper.com/programming/anthropic-appears-to-have-ordered-ai-tool-claude-to-stop-remaking-video-games": "20261102",
-    "https://www.youtube.com/watch?v=AMoKKtNFkDs": "20261102",
-    "https://twitter.com/AnthropicAI/status/2115871889549865429": "20261102",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xlkghv/opus_55_surviving_the_entire_october_ai_release/": "20261102",
-    "https://www.reddit.com/r/Anthropic/comments/1xlhlnr/openai_and_anthropic_are_so_afraid_of_people/": "20261102",
-    "https://www.reddit.com/r/Anthropic/comments/1xl75l2/claude_opus_56_rolling_out_with_mythos_and_fable/": "20261102",
-    "https://www.reddit.com/r/ClaudeAI/comments/1xl7cyr/were_actually_going_to_get_fable_55_and_gpt62/": "20261102",
-    "https://www.reddit.com/r/Anthropic/comments/1xlb4bt/blocking_reverse_engineering_while_ignoring_mass/": "20261102",
-    "https://x.com/trq212/status/2116976789046350040": "20261102",
-    "https://x.com/amorriscode/status/2117010093334249533": "20261102",
-    "https://x.com/karpathy/status/2116957135661945283": "20261102",
     "https://www.anthropic.com/news/security": "20261103",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.317": "20261103",
     "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11": "20261103",
@@ -945,6 +931,12 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic": "20270101",
     "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/": "20270101",
     "https://www.hallattorneys.com/dockets/anthropic": "20270101",
-    "https://news.ycombinator.com/item?id=51140488": "20270101"
+    "https://news.ycombinator.com/item?id=51140488": "20270101",
+    "https://www.anthropic.com/news/announcements": "20270102",
+    "https://news.ycombinator.com/item?id=51145835": "20270102",
+    "https://pathguided.com/reports/workhorses": "20270102",
+    "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "20270102",
+    "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12": "20270102",
+    "https://simonwillison.net/2027/Jan/1/2026-in-llms/": "20270102"
   }
 }
